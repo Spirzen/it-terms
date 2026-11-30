@@ -1,4 +1,4 @@
-# terms.spirzen.ru — глоссарий «Вселенная IT»
+# terms.spirzen.ru — глоссарий «Spirzen»
 
 Astro-сайт глоссария (~4250 терминов). URL: `/glossary/{буква}#{термин}`.
 
